@@ -4,7 +4,7 @@ A Roblox game, and a test bed for agentic coding and code review.
 Priority: speed and accuracy over token use.
 
 ## Commands
-- Setup (Linux, done automatically by the session hook): `bash scripts/setup.sh`
+- Setup (Linux or Git Bash, done automatically by the session hook): `bash scripts/setup.sh`
 - Check, must pass before work is done: `bash scripts/check.sh`
 - Tests only: `.tools/lune run tests/run`
 - Format: `.tools/stylua src tests`

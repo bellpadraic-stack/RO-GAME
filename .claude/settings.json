@@ -1,7 +1,7 @@
 {
 	"hooks": {
 		"SessionStart": [
-			{ "hooks": [{ "type": "command", "command": "if [ \"$(uname -sm)\" = 'Linux x86_64' ]; then bash \"$CLAUDE_PROJECT_DIR/scripts/setup.sh\"; fi", "timeout": 300 }] }
+			{ "hooks": [{ "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/setup.sh\"", "timeout": 300 }] }
 		],
 		"Stop": [
 			{ "hooks": [{ "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/stop-check.sh\"", "timeout": 120 }] }
