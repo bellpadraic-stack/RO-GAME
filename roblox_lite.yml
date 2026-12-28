@@ -1,0 +1,38 @@
+# selene's full "roblox" library has to download Roblox's API dump, which cloud
+# sessions cannot reach. This lists the Roblox globals instead. luau-lsp does
+# the detailed API type checking. Add a global here when the code needs it.
+---
+base: luau
+globals:
+  game:
+    any: true
+  workspace:
+    any: true
+  script:
+    any: true
+  Instance.new:
+    args:
+      - type: string
+      - type: any
+        required: false
+  Vector3.new:
+    args:
+      - type: number
+        required: false
+      - type: number
+        required: false
+      - type: number
+        required: false
+  CFrame:
+    any: true
+  Color3:
+    any: true
+  UDim2:
+    any: true
+  Enum:
+    any: true
+  task:
+    any: true
+  typeof:
+    args:
+      - type: any
